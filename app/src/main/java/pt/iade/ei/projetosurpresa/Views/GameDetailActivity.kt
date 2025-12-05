@@ -143,8 +143,8 @@ fun GameDetailBottomSheetContent(
 }
 
 @Composable
-fun GameChangeImageSizeFunction(game: GameItem) {
-    Row( // parte de cima que mostra a imagem e descrição do jogo
+fun GameChangeImageSizeFunction(game: GameItem) { // cria uma função para mudar o tamanho da imagem e criar uma row onde ela tá
+    Row(
         modifier = Modifier
             .fillMaxWidth()
             .padding(16.dp)
@@ -209,7 +209,7 @@ fun GameDetailView(
                 title = {
                     Row(
                         modifier = Modifier.fillMaxWidth(),
-                        horizontalArrangement = Arrangement.SpaceBetween, // Pushes elements apart
+                        horizontalArrangement = Arrangement.SpaceBetween,
                         verticalAlignment = Alignment.CenterVertically
                     ) {
                         Text(
@@ -237,7 +237,6 @@ fun GameDetailView(
                 .verticalScroll(rememberScrollState()) // deixa dar scroll
         ) {
             GameChangeImageSizeFunction(game)
-            // Show game info.
 
             Text(
                 text = "Purchasable Items",
