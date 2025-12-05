@@ -106,7 +106,7 @@ fun MainView(
                 NavigationBarItem(
                     selected = false,
                     onClick = { },
-                    icon = { Icon(Icons.Default.DateRange, contentDescription = "History") },
+                    icon = { Icon(Icons.Default.DateRange, contentDescription = "History") }, // icone mais parecido que encontrei
                     label = { Text("History") }
                 )
                 NavigationBarItem(

@@ -168,7 +168,7 @@ fun GameChangeImageSizeFunction(game: GameItem) { // cria uma função para muda
         ) {
             Text(
                 text = "Description\n",
-                fontSize = 20.sp,
+                fontSize = 24.sp,
                 fontWeight = FontWeight.Bold
             )
             Text(
