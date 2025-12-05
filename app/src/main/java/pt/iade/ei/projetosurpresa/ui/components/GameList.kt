@@ -70,7 +70,6 @@ fun GameListItem(
     item: GameItem,
     onClick: () -> Unit
 ) {
-    // A helper function that takes the whole GameItem object and breaks it down for the main function.
     // Função intermediaria
     GameListItem(
         gamename = item.gamename,
